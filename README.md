@@ -1,7 +1,7 @@
 ## 👋 I'm nianzhibai
 
 - Build great things.
-- Free speech.
+- Human rights.
 - End dictatorship.
 
 ![GitHub Stats](https://github-stats-extended.vercel.app/api?username=nianzhibai&role=OWNER,ORGANIZATION_MEMBER,COLLABORATOR&show_icons=true&theme=tokyonight)
